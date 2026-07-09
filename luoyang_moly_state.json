@@ -1,0 +1,16 @@
+{
+  "source": "sina",
+  "trade_date": "2026-07-09",
+  "main_net": 233642986.45,
+  "super_large_net": 0.0,
+  "large_net": 0.0,
+  "medium_net": 0.0,
+  "small_net": 0.0,
+  "main_in": 1911062583.95,
+  "main_out": 1677419597.5,
+  "total_net": 475309136.83,
+  "total_in": 2711293343.49,
+  "total_out": 2235984206.66,
+  "retail_net": 241666150.38,
+  "signal": "buy"
+}
