@@ -1,0 +1,13 @@
+{
+  "trade_date": "2026-07-17",
+  "data_source": "tencent_quote_fallback",
+  "main_net": -405146369.0,
+  "super_large_net": null,
+  "large_net": null,
+  "medium_net": null,
+  "small_net": null,
+  "signal": "卖出",
+  "close": 17.41,
+  "pct_change": -4.34,
+  "updated_at": "2026-07-17 08:22:33"
+}
