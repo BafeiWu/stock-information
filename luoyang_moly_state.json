@@ -1,0 +1,12 @@
+{
+  "trade_date": "2026-07-20",
+  "close": 17.99,
+  "pct_chg": 3.33,
+  "main_net": 281093840.0,
+  "super_large_net": 148715340.0,
+  "large_net": 132378500.0,
+  "mid_net": 22174800.0,
+  "small_net": -303268640.0,
+  "signal": "buy",
+  "source": "ths+sina"
+}
