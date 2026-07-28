@@ -1,0 +1,14 @@
+{
+  "trade_date": "2026-07-28",
+  "main_net": -257522960.0,
+  "super_large_net": -166370240.0,
+  "large_net": -91152720.0,
+  "medium_net": 89985216.0,
+  "small_net": 167537728.0,
+  "main_pct": -8.12,
+  "close_price": 19.0,
+  "pct_change": -1.86,
+  "signal": "sell",
+  "source": "eastmoney-emdatah5-direct(getDBHistoryData)",
+  "pushed_at": "2026-07-28T17:40:59.585502+08:00"
+}
