@@ -1,0 +1,11 @@
+{
+  "trade_date": "2026-08-03",
+  "main_net": -430274530.0,
+  "super_large_net": 0.0,
+  "large_net": 0.0,
+  "medium_net": 0.0,
+  "small_net": 0.0,
+  "signal": "主力卖出",
+  "source": "tencent-quote(外盘内盘近似)",
+  "pushed_at": "2026-08-03 07:29:50"
+}
