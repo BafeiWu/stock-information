@@ -1,0 +1,13 @@
+{
+  "trade_date": "2026-08-10",
+  "main_net": -211106000.0,
+  "super_large_net": -102314656.0,
+  "large_net": -108791344.0,
+  "medium_net": 22817008.0,
+  "small_net": 188288976.0,
+  "signal": "卖出",
+  "close_price": "20.75",
+  "pct_change": "-0.38",
+  "source": "eastmoney_h5_fallback",
+  "pushed_at": "2026-08-10 07:12:46"
+}
