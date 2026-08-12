@@ -1,0 +1,16 @@
+{
+  "trade_date": "2026-08-12",
+  "main_net": -640459440.0,
+  "main_pct": -13.36,
+  "super_large_net": -257967200.0,
+  "super_large_pct": -5.38,
+  "large_net": -382492240.0,
+  "large_pct": -7.98,
+  "medium_net": 69637568.0,
+  "medium_pct": 1.45,
+  "small_net": 570821888.0,
+  "small_pct": 11.91,
+  "close": 19.0,
+  "pct": -0.68,
+  "signal": "卖出"
+}
