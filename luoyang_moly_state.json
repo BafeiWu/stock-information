@@ -1,0 +1,17 @@
+{
+  "trade_date": "2026-08-13",
+  "main_net": -1119000000.0,
+  "super_large_net": null,
+  "large_net": null,
+  "medium_net": null,
+  "small_net": null,
+  "main_pct": null,
+  "signal": "卖出",
+  "source": "同花顺(stock_fund_flow_individual 即时, 降级模式)",
+  "close": 18.41,
+  "chg_pct": -3.11,
+  "in_amount": 2206000000.0,
+  "out_amount": 3325000000.0,
+  "deal_amount": 5531000000.0,
+  "degraded": true
+}
