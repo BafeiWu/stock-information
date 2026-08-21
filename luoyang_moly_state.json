@@ -1,0 +1,10 @@
+{
+  "trade_date": "2026-08-21",
+  "main_net": 386000000.0,
+  "super_big_net": 0.0,
+  "big_net": 0.0,
+  "signal": "买入",
+  "source": "akshare(stock_fund_flow_individual, 同花顺兜底)",
+  "breakdown_available": false,
+  "saved_at": "2026-08-21 15:26:54"
+}
