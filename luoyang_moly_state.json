@@ -1,0 +1,18 @@
+{
+  "trade_date": "2026-08-25",
+  "name": "洛阳钼业",
+  "code": "603993",
+  "main": -553933824,
+  "super": -410029616,
+  "large": -143904208,
+  "medium": 153259616,
+  "small": 400674192,
+  "signal": "卖出",
+  "main_pct": -1610.0,
+  "super_pct": -1192.0,
+  "large_pct": -418.0,
+  "medium_pct": 445.0,
+  "small_pct": 1165.0,
+  "source": "datapc备用源",
+  "updated_at": "2026-08-25T07:28:29.252229"
+}
