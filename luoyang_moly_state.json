@@ -1,0 +1,13 @@
+{
+  "trade_date": "2026-08-27",
+  "source": "ak.stock_fund_flow_individual(同花顺)+腾讯行情",
+  "main_net": -463999999.99999994,
+  "super_large_net": null,
+  "large_net": null,
+  "medium_net": null,
+  "small_net": null,
+  "signal": "卖出",
+  "close": 19.51,
+  "pct": -0.41,
+  "updated_at": "2026-08-27 07:17:30"
+}
