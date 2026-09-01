@@ -1,0 +1,14 @@
+{
+  "date": "2026-09-01",
+  "main_net": -119671312.0,
+  "small_net": -9416336.0,
+  "medium_net": 129087648.0,
+  "large_net": -85842128.0,
+  "superlarge_net": -33829184.0,
+  "close": 19.06,
+  "chg_pct": 0.0,
+  "trade_date": "2026-09-01",
+  "source": "emdatah5(东方财富同源)",
+  "signal": "sell",
+  "updated_at": "2026-09-01T15:15:29"
+}
